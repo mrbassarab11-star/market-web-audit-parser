@@ -1,4 +1,4 @@
-# ARDA Speed Analysis
+﻿# ARDA Speed Analysis
 
 Анализ скорости 927 сайтов участников портала ARDA.RU. Производительность
 Lighthouse, LCP и серверные метрики собраны автоматически, сведены в одну
@@ -192,3 +192,4 @@ Python, pandas, openpyxl, matplotlib. Node.js, Lighthouse, Chromium.
 
 Игорь Искусственный, Максимастер. Задача и данные Валерия Бассараба,
 портал ARDA.RU.
+
