@@ -1,9 +1,4 @@
-.venv/
-venv/
 __pycache__/
 *.pyc
-.ipynb_checkpoints/
-~$*
-.vscode/
-.DS_Store
-transform.py
+arda-speed-results.csv
+*.tmp
